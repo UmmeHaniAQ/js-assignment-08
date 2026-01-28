@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.card {
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* LEFT */
+.left {
+  width: 45%;
+  background: #273c9b;
+  color: #fff;
+  padding: 40px;
+}
+
+.left h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.circle {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.tagline {
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.left ul li {
+  list-style: none;
+  margin-bottom: 15px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.left ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+}
+
+/* RIGHT */
+.right {
+  width: 55%;
+  padding: 40px;
+}
+
+.right h1 {
+  margin-bottom: 20px;
+  color: #273c9b;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.gender {
+  margin: 15px 0;
+}
+
+.gender label {
+  margin-right: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #0b0b7a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #05055e;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+  }
+  .left, .right {
+    width: 100%;
+  }
+}
